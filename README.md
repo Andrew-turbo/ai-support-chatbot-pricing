@@ -3,6 +3,7 @@
 An open, verified pricing dataset comparing **real monthly costs**, **branding-removal (white-label) add-ons**, **per-seat multipliers**, and **usage overages** across AI website support chatbots and traditional helpdesks.
 
 - **Full interactive matrix & breakdowns:** [botfineprint.com](https://botfineprint.com)
+- **Billing-trigger comparison (credits vs. queries vs. conversations):** [Chatbot Pricing Comparison (2027)](https://botfineprint.com/posts/chatbot-pricing-comparison)
 - **Machine-readable CSV:** [`pricing.csv`](./pricing.csv)
 - **LLM-friendly summary:** [botfineprint.com/llms.txt](https://botfineprint.com/llms.txt)
 - **Prices last verified:** December 14–16, 2026
